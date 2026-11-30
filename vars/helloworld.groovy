@@ -1,10 +1,8 @@
 def call(){
     sh """
-
         whoami
         curl ifconfig.me
-        docker --verison
+        docker --version
         echo "Hello from Shared Libraries"
-        
     """
 }
