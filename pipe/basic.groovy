@@ -1,4 +1,4 @@
-@Library('jenkins-shared-lib@main')
+@Library('jenkins-shared-lib@master')
 pipeline{
 
 
