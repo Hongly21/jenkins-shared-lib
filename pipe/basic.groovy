@@ -1,14 +1,14 @@
+@Library('ite-jenkins-shared-lib@main') _
 pipeline{
-    agent any
 
 
-
+    agent any 
     stages{
-        stage('hello world'){
-            steps{
-                sh """
-                hello world
-                """
+        stage("Test"){
+            steps {
+                script{
+                    helloWorld()
+                }
             }
         }
     }
