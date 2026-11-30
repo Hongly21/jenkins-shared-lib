@@ -1,4 +1,4 @@
-@Library('ite-jenkins-shared-lib@main') _
+@Library('jenkins-shared-lib@main') _
 pipeline{
 
 
